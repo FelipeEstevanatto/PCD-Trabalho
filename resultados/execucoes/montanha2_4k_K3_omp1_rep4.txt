@@ -1,0 +1,49 @@
+﻿COMANDO: .\bilateral_omp.exe 1 3 imagens\montanha2_4k.ppm 25
+EXIT: 0
+TEMPO EXTERNO: 4.051386 s
+
+Detected a hypervisor/virtualization technology. Some metrics might not be available due to configuration or availability of virtual hardware features.
+
+=====  Processor information  =====
+Hybrid processor         : no
+IBRS and IBPB supported  : yes
+STIBP supported          : yes
+Spec arch caps supported : yes
+Max CPUID level          : 27
+CPU family               : 6
+CPU model number         : 126
+Number of physical cores: 4
+Number of logical cores: 8
+Number of online logical cores: 8
+Threads (logical cores) per physical core: 2
+Num sockets: 1
+Physical cores per socket: 4
+Last level cache slices per socket: 4
+Core PMU (perfmon) version: 5
+Number of core PMU generic (programmable) counters: 8
+Width of generic (programmable) counters: 48 bits
+Number of core PMU fixed counters: 4
+Width of fixed counters: 48 bits
+Nominal core frequency: 1200000000 Hz
+IBRS enabled in the kernel   : yes
+STIBP enabled in the kernel  : no
+The processor is not susceptible to Rogue Data Cache Load: yes
+The processor supports enhanced IBRS                     : yes
+Package thermal spec power: 15 Watt; Package minimum power: 0 Watt; Package maximum power: 0 Watt;
+
+Socket 0: 0 PCU units detected. 0 IIO units detected. 0 IRP units detected. 0 CHA/CBO units detected. 0 MDF units detected. 0 UBOX units detected. 0 CXL units detected. 0 PCIE_GEN5x16 units detected. 0 PCIE_GEN5x8 units detected.
+
+Intel PCM inicializado com sucesso.
+bilateral OMP  |  2048x1365 x 3  |  raio 3  |  threads=1  |  CPUs=8
+entrada: imagens\montanha2_4k.ppm  |  sigma_s=1.50 sigma_r=50.00 AWGN=25.0
+PSNR bilateral vs original = 27.09 dB
+PSNR gaussian vs original = 20.63 dB
+
+========== TEMPO E ENERGIA (INTEL PCM) ==========
+Entrada:               tempo: 0.184035 s  |  energia: 2.289734 J
+Filtro gaussiano:      tempo: 0.164676 s  |  energia: 2.221252 J
+Filtro bilateral:      tempo: 2.319565 s  |  energia: 30.235962 J
+Calculo do PSNR:       tempo: 0.019933 s  |  energia: 0.243408 J
+Totais:                tempo: 2.688209 s  |  energia: 34.990356 J
+=================================================
+

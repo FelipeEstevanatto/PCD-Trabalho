@@ -1,0 +1,53 @@
+﻿COMANDO: C:\Program Files\Microsoft MPI\Bin\mpiexec.exe -n 16 .\bilateral_mpi.exe 5 imagens\montanha_4k.ppm 25
+EXIT: 0
+TEMPO EXTERNO: 9.3876444 s
+tempo_s=6.768617
+
+Detected a hypervisor/virtualization technology. Some metrics might not be available due to configuration or availability of virtual hardware features.
+
+=====  Processor information  =====
+Hybrid processor         : no
+IBRS and IBPB supported  : yes
+STIBP supported          : yes
+Spec arch caps supported : yes
+Max CPUID level          : 27
+CPU family               : 6
+CPU model number         : 126
+Number of physical cores: 4
+Number of logical cores: 8
+Number of online logical cores: 8
+Threads (logical cores) per physical core: 2
+Num sockets: 1
+Physical cores per socket: 4
+Last level cache slices per socket: 4
+Core PMU (perfmon) version: 5
+Number of core PMU generic (programmable) counters: 8
+Width of generic (programmable) counters: 48 bits
+Number of core PMU fixed counters: 4
+Width of fixed counters: 48 bits
+Nominal core frequency: 1200000000 Hz
+IBRS enabled in the kernel   : yes
+STIBP enabled in the kernel  : no
+The processor is not susceptible to Rogue Data Cache Load: yes
+The processor supports enhanced IBRS                     : yes
+Package thermal spec power: 15 Watt; Package minimum power: 0 Watt; Package maximum power: 0 Watt;
+
+Socket 0: 0 PCU units detected. 0 IIO units detected. 0 IRP units detected. 0 CHA/CBO units detected. 0 MDF units detected. 0 UBOX units detected. 0 CXL units detected. 0 PCIE_GEN5x16 units detected. 0 PCIE_GEN5x8 units detected.
+
+Intel PCM inicializado com sucesso.
+bilateral MPI  |  4000x2250 x 3  |  raio 5  |  processos=16
+entrada: imagens\montanha_4k.ppm  |  sigma_s=2.50 sigma_r=50.00 AWGN=25.0
+PSNR bilateral vs original = 26.16 dB
+PSNR gaussian vs original = 20.41 dB
+
+========== TEMPO E ENERGIA (INTEL PCM) ==========
+Entrada:               tempo: 0.623602 s  |  energia: 8.318481 J
+Filtro gaussiano:      tempo: 0.505112 s  |  energia: 6.883545 J
+Filtro bilateral:      tempo: 6.768617 s  |  energia: 126.374695 J
+Calculo do PSNR:       tempo: 0.070377 s  |  energia: 0.792786 J
+Totais:                tempo: 7.967709 s  |  energia: 142.369507 J
+=================================================
+  calculo (max proc.): tempo: 5.774477 s
+  comunicacao+espera:  tempo: 0.994140 s
+  calculo min/max proc.: 3.366153 / 5.774477 s  (desequilibrio 41.7%)
+

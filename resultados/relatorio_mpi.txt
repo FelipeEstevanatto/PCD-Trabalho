@@ -1,0 +1,79 @@
+Total interno = soma das 4 etapas instrumentadas; externo = duracao do comando, incluindo inicializacao e finalizacao.
+Energia total nao inclui as partes nao instrumentadas. Potencia = energia/tempo por execucao; EDP = energia x tempo.
+PSNR: imagem ruidosa vs original, imagem filtrada vs original. Valores impressos com 2 casas decimais.
+IC95: semi-amplitude t de Student; ausente se n<2. Razoes: medias de repeticoes pareadas, IC aproximado delta.
+Testes t pareados exploratorios, sem correcao por comparacoes multiplas. Nao interpretar p como prova de igualdade.
+Comunicacao+espera inclui alocacao, empacotamento e demais custos fora do kernel local, nao apenas rede.
+Valores ausentes nao sao zero. Barras de energia podem ter n diferente das barras de tempo; consultar CSV.
+As quatro etapas medem energia PCM dos dominios expostos pela DLL, nao necessariamente consumo da tomada.
+
+RESULTADOS
+montanha2_4k | raio=3 | sigma=25 | seq     | n=10 | filtro=2.324 s | E filtro=30.258 J | total=2.691 s | E total=34.958 J | PSNR=27.09 dB
+montanha2_4k | raio=3 | sigma=25 | omp1    | n=10 | filtro=2.318 s | E filtro=30.143 J | total=2.687 s | E total=34.840 J | PSNR=27.09 dB
+montanha2_4k | raio=3 | sigma=25 | omp2    | n=10 | filtro=1.407 s | E filtro=21.125 J | total=1.779 s | E total=25.884 J | PSNR=27.09 dB
+montanha2_4k | raio=3 | sigma=25 | omp4    | n=10 | filtro=0.848 s | E filtro=17.211 J | total=1.218 s | E total=21.914 J | PSNR=27.09 dB
+montanha2_4k | raio=3 | sigma=25 | omp8    | n=10 | filtro=0.765 s | E filtro=15.888 J | total=1.140 s | E total=20.625 J | PSNR=27.09 dB
+montanha2_4k | raio=3 | sigma=25 | omp16   | n=10 | filtro=0.774 s | E filtro=15.913 J | total=1.145 s | E total=20.630 J | PSNR=27.09 dB
+montanha2_4k | raio=3 | sigma=25 | mpi1    | n=10 | filtro=2.356 s | E filtro=30.715 J | total=2.745 s | E total=35.987 J | PSNR=27.09 dB
+montanha2_4k | raio=3 | sigma=25 | mpi2    | n=10 | filtro=1.327 s | E filtro=23.832 J | total=1.710 s | E total=29.028 J | PSNR=27.09 dB
+montanha2_4k | raio=3 | sigma=25 | mpi4    | n=10 | filtro=0.949 s | E filtro=18.674 J | total=1.334 s | E total=23.897 J | PSNR=27.09 dB
+montanha2_4k | raio=3 | sigma=25 | mpi8    | n=10 | filtro=0.803 s | E filtro=16.760 J | total=1.193 s | E total=22.123 J | PSNR=27.09 dB
+montanha2_4k | raio=3 | sigma=25 | mpi16   | n=10 | filtro=0.851 s | E filtro=17.362 J | total=1.247 s | E total=22.995 J | PSNR=27.09 dB
+montanha2_4k | raio=5 | sigma=25 | seq     | n=10 | filtro=5.776 s | E filtro=73.850 J | total=6.150 s | E total=78.674 J | PSNR=27.04 dB
+montanha2_4k | raio=5 | sigma=25 | omp1    | n=10 | filtro=5.756 s | E filtro=73.775 J | total=6.130 s | E total=78.618 J | PSNR=27.04 dB
+montanha2_4k | raio=5 | sigma=25 | omp2    | n=10 | filtro=3.535 s | E filtro=51.780 J | total=3.905 s | E total=56.544 J | PSNR=27.04 dB
+montanha2_4k | raio=5 | sigma=25 | omp4    | n=10 | filtro=2.285 s | E filtro=41.484 J | total=2.657 s | E total=46.326 J | PSNR=27.04 dB
+montanha2_4k | raio=5 | sigma=25 | omp8    | n=10 | filtro=1.954 s | E filtro=37.254 J | total=2.327 s | E total=42.034 J | PSNR=27.04 dB
+montanha2_4k | raio=5 | sigma=25 | omp16   | n=10 | filtro=1.960 s | E filtro=37.597 J | total=2.333 s | E total=42.460 J | PSNR=27.04 dB
+montanha2_4k | raio=5 | sigma=25 | mpi1    | n=10 | filtro=5.869 s | E filtro=74.056 J | total=6.257 s | E total=79.400 J | PSNR=27.04 dB
+montanha2_4k | raio=5 | sigma=25 | mpi2    | n=10 | filtro=3.275 s | E filtro=55.663 J | total=3.662 s | E total=60.922 J | PSNR=27.04 dB
+montanha2_4k | raio=5 | sigma=25 | mpi4    | n=10 | filtro=2.307 s | E filtro=42.640 J | total=2.695 s | E total=47.907 J | PSNR=27.04 dB
+montanha2_4k | raio=5 | sigma=25 | mpi8    | n=10 | filtro=2.052 s | E filtro=39.129 J | total=2.443 s | E total=44.531 J | PSNR=27.04 dB
+montanha2_4k | raio=5 | sigma=25 | mpi16   | n=10 | filtro=2.129 s | E filtro=40.361 J | total=2.535 s | E total=46.291 J | PSNR=27.04 dB
+montanha2_4k | raio=7 | sigma=25 | seq     | n=10 | filtro=10.625 s | E filtro=137.275 J | total=10.993 s | E total=142.045 J | PSNR=26.75 dB
+montanha2_4k | raio=7 | sigma=25 | omp1    | n=10 | filtro=10.781 s | E filtro=137.911 J | total=11.153 s | E total=142.759 J | PSNR=26.75 dB
+montanha2_4k | raio=7 | sigma=25 | omp2    | n=10 | filtro=6.764 s | E filtro=97.488 J | total=7.135 s | E total=102.316 J | PSNR=26.75 dB
+montanha2_4k | raio=7 | sigma=25 | omp4    | n=10 | filtro=4.252 s | E filtro=76.779 J | total=4.623 s | E total=81.516 J | PSNR=26.75 dB
+montanha2_4k | raio=7 | sigma=25 | omp8    | n=10 | filtro=3.678 s | E filtro=68.318 J | total=4.056 s | E total=73.343 J | PSNR=26.75 dB
+montanha2_4k | raio=7 | sigma=25 | omp16   | n=10 | filtro=3.684 s | E filtro=68.815 J | total=4.055 s | E total=73.603 J | PSNR=26.75 dB
+montanha2_4k | raio=7 | sigma=25 | mpi1    | n=10 | filtro=10.793 s | E filtro=138.552 J | total=11.182 s | E total=143.861 J | PSNR=26.75 dB
+montanha2_4k | raio=7 | sigma=25 | mpi2    | n=10 | filtro=6.380 s | E filtro=100.807 J | total=6.765 s | E total=106.047 J | PSNR=26.75 dB
+montanha2_4k | raio=7 | sigma=25 | mpi4    | n=10 | filtro=4.329 s | E filtro=78.538 J | total=4.716 s | E total=83.823 J | PSNR=26.75 dB
+montanha2_4k | raio=7 | sigma=25 | mpi8    | n=10 | filtro=3.815 s | E filtro=70.015 J | total=4.217 s | E total=75.467 J | PSNR=26.75 dB
+montanha2_4k | raio=7 | sigma=25 | mpi16   | n=10 | filtro=3.905 s | E filtro=72.221 J | total=4.307 s | E total=77.978 J | PSNR=26.75 dB
+montanha_4k | raio=3 | sigma=25 | seq     | n=10 | filtro=7.589 s | E filtro=98.891 J | total=8.766 s | E total=114.315 J | PSNR=26.77 dB
+montanha_4k | raio=3 | sigma=25 | omp1    | n=10 | filtro=7.616 s | E filtro=100.656 J | total=8.786 s | E total=115.555 J | PSNR=26.77 dB
+montanha_4k | raio=3 | sigma=25 | omp2    | n=10 | filtro=4.622 s | E filtro=67.354 J | total=5.802 s | E total=82.390 J | PSNR=26.77 dB
+montanha_4k | raio=3 | sigma=25 | omp4    | n=10 | filtro=3.058 s | E filtro=56.366 J | total=4.241 s | E total=71.658 J | PSNR=26.77 dB
+montanha_4k | raio=3 | sigma=25 | omp8    | n=10 | filtro=2.567 s | E filtro=48.959 J | total=3.739 s | E total=63.883 J | PSNR=26.77 dB
+montanha_4k | raio=3 | sigma=25 | omp16   | n=10 | filtro=2.595 s | E filtro=48.852 J | total=3.769 s | E total=63.776 J | PSNR=26.77 dB
+montanha_4k | raio=3 | sigma=25 | mpi1    | n=10 | filtro=7.671 s | E filtro=98.216 J | total=8.862 s | E total=113.789 J | PSNR=26.77 dB
+montanha_4k | raio=3 | sigma=25 | mpi2    | n=10 | filtro=4.432 s | E filtro=72.411 J | total=5.630 s | E total=87.917 J | PSNR=26.77 dB
+montanha_4k | raio=3 | sigma=25 | mpi4    | n=10 | filtro=2.997 s | E filtro=55.341 J | total=4.184 s | E total=70.795 J | PSNR=26.77 dB
+montanha_4k | raio=3 | sigma=25 | mpi8    | n=10 | filtro=2.696 s | E filtro=50.926 J | total=3.904 s | E total=66.782 J | PSNR=26.77 dB
+montanha_4k | raio=3 | sigma=25 | mpi16   | n=10 | filtro=2.809 s | E filtro=52.948 J | total=4.007 s | E total=68.834 J | PSNR=26.77 dB
+montanha_4k | raio=5 | sigma=25 | seq     | n=10 | filtro=18.484 s | E filtro=238.525 J | total=19.668 s | E total=253.531 J | PSNR=26.16 dB
+montanha_4k | raio=5 | sigma=25 | omp1    | n=10 | filtro=18.562 s | E filtro=237.733 J | total=19.741 s | E total=252.592 J | PSNR=26.16 dB
+montanha_4k | raio=5 | sigma=25 | omp2    | n=10 | filtro=11.865 s | E filtro=167.954 J | total=13.047 s | E total=182.885 J | PSNR=26.16 dB
+montanha_4k | raio=5 | sigma=25 | omp4    | n=10 | filtro=7.457 s | E filtro=132.761 J | total=8.635 s | E total=147.614 J | PSNR=26.16 dB
+montanha_4k | raio=5 | sigma=25 | omp8    | n=10 | filtro=6.583 s | E filtro=116.442 J | total=7.770 s | E total=131.312 J | PSNR=26.16 dB
+montanha_4k | raio=5 | sigma=25 | omp16   | n=10 | filtro=6.667 s | E filtro=115.952 J | total=7.866 s | E total=130.767 J | PSNR=26.16 dB
+montanha_4k | raio=5 | sigma=25 | mpi1    | n=10 | filtro=18.915 s | E filtro=242.827 J | total=20.114 s | E total=258.400 J | PSNR=26.16 dB
+montanha_4k | raio=5 | sigma=25 | mpi2    | n=10 | filtro=10.849 s | E filtro=172.995 J | total=12.049 s | E total=188.402 J | PSNR=26.16 dB
+montanha_4k | raio=5 | sigma=25 | mpi4    | n=10 | filtro=7.806 s | E filtro=133.050 J | total=9.014 s | E total=148.412 J | PSNR=26.16 dB
+montanha_4k | raio=5 | sigma=25 | mpi8    | n=10 | filtro=6.679 s | E filtro=120.978 J | total=7.882 s | E total=136.666 J | PSNR=26.16 dB
+montanha_4k | raio=5 | sigma=25 | mpi16   | n=10 | filtro=6.891 s | E filtro=124.473 J | total=8.102 s | E total=140.279 J | PSNR=26.16 dB
+montanha_4k | raio=7 | sigma=25 | seq     | n=10 | filtro=34.030 s | E filtro=438.908 J | total=35.207 s | E total=453.933 J | PSNR=25.61 dB
+montanha_4k | raio=7 | sigma=25 | omp1    | n=10 | filtro=34.346 s | E filtro=443.302 J | total=35.550 s | E total=458.504 J | PSNR=25.61 dB
+montanha_4k | raio=7 | sigma=25 | omp2    | n=10 | filtro=21.194 s | E filtro=307.249 J | total=22.384 s | E total=322.200 J | PSNR=25.61 dB
+montanha_4k | raio=7 | sigma=25 | omp4    | n=10 | filtro=14.474 s | E filtro=234.774 J | total=15.692 s | E total=249.681 J | PSNR=25.61 dB
+montanha_4k | raio=7 | sigma=25 | omp8    | n=10 | filtro=12.437 s | E filtro=210.335 J | total=13.641 s | E total=225.097 J | PSNR=25.61 dB
+montanha_4k | raio=7 | sigma=25 | omp16   | n=10 | filtro=12.390 s | E filtro=212.070 J | total=13.605 s | E total=227.103 J | PSNR=25.61 dB
+montanha_4k | raio=7 | sigma=25 | mpi1    | n=10 | filtro=34.358 s | E filtro=444.555 J | total=35.570 s | E total=460.267 J | PSNR=25.61 dB
+montanha_4k | raio=7 | sigma=25 | mpi2    | n=10 | filtro=19.778 s | E filtro=314.752 J | total=20.971 s | E total=330.261 J | PSNR=25.61 dB
+montanha_4k | raio=7 | sigma=25 | mpi4    | n=10 | filtro=14.915 s | E filtro=242.418 J | total=16.140 s | E total=257.594 J | PSNR=25.61 dB
+montanha_4k | raio=7 | sigma=25 | mpi8    | n=10 | filtro=12.837 s | E filtro=216.414 J | total=14.065 s | E total=232.055 J | PSNR=25.61 dB
+montanha_4k | raio=7 | sigma=25 | mpi16   | n=10 | filtro=13.159 s | E filtro=216.304 J | total=14.405 s | E total=231.943 J | PSNR=25.61 dB
+
+AVISOS
+Nenhum aviso detectado.

@@ -1,0 +1,50 @@
+﻿{
+    "data":  "2026-12-06T20:05:31.6611451-03:00",
+    "repeticoes":  10,
+    "imagens":  [
+                    "montanha_4k",
+                    "montanha2_4k"
+                ],
+    "raios":  [
+                  3,
+                  5,
+                  7
+              ],
+    "processos":  [
+                      1,
+                      2,
+                      4,
+                      8,
+                      16
+                  ],
+    "configs":  [
+                    "seq",
+                    "omp1",
+                    "mpi1",
+                    "omp2",
+                    "mpi2",
+                    "omp4",
+                    "mpi4",
+                    "omp8",
+                    "mpi8",
+                    "omp16",
+                    "mpi16"
+                ],
+    "sigma":  "25",
+    "seed":  2026,
+    "sintetica":  false,
+    "afinidade":  false,
+    "permitir_sem_energia":  false,
+    "pular_validacao":  false,
+    "pular_aquecimento":  false,
+    "mpiexec":  "C:\\Program Files\\Microsoft MPI\\Bin\\mpiexec.exe",
+    "computador":  "WALLY",
+    "cpus_logicas":  8,
+    "versao_powershell":  "5.1.26100.9818",
+    "sha256":  {
+                   ".\\bilateral_seq.exe":  "AB363440536A2210EC41E3565B1EF4A3F90803758A4127F8402E0C75E4758A20",
+                   ".\\bilateral_omp.exe":  "46E0F143C252CE7029DF6AD4D95FCAFEC21B09A89C60E9AE80535BE9874D3C06",
+                   ".\\bilateral_mpi.exe":  "E9974A426EC18DAEB98FFB09678E3B55599998257500FE6DC6750F163201B362",
+                   ".\\pcm_energy.dll":  "A8655A43D37B5C2517CDF4DFF33D5EC0BB171574FE8F4B72E2F12880AF6AFB09"
+               }
+}
